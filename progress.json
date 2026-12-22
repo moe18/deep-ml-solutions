@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-11-13T14:52:00.863Z",
+  "generated_at": "2026-12-22T21:39:08.430Z",
   "items": {
     "math:12": {
       "kind": "math",
@@ -35,6 +35,19 @@
       "last_pushed_at": "2026-11-13T14:51:59.428Z",
       "language": "python",
       "lines": 23
+    },
+    "intuition:score-every-movie": {
+      "kind": "intuition",
+      "id": "score-every-movie",
+      "title": "Score every movie at once",
+      "difficulty": "easy",
+      "category": "How similar",
+      "url": "https://www.deep-ml.com/intuition/score-every-movie",
+      "path": "intuition/score-every-movie-score-every-movie-at-once",
+      "first_solved_at": "2026-12-22T21:39:07.296Z",
+      "last_pushed_at": "2026-12-22T21:39:07.296Z",
+      "language": "python",
+      "lines": 7
     }
   }
 }
