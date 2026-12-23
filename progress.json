@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-23T15:16:22.510Z",
+  "generated_at": "2026-12-23T19:05:38.322Z",
   "items": {
     "math:12": {
       "kind": "math",
@@ -61,6 +61,19 @@
       "last_pushed_at": "2026-12-23T15:16:20.902Z",
       "language": "python",
       "lines": 13
+    },
+    "lab:8648a028-571b-4a78-89a7-3eb04f29963f": {
+      "kind": "lab",
+      "id": "8648a028-571b-4a78-89a7-3eb04f29963f",
+      "title": "Best Graph Optimizer",
+      "difficulty": "hard",
+      "category": "Compilers",
+      "url": "https://www.deep-ml.com/labs/8648a028-571b-4a78-89a7-3eb04f29963f",
+      "path": "labs/8648a028-571b-4a78-89a7-3eb04f29963f-best-graph-optimizer",
+      "first_solved_at": "2026-12-23T19:05:36.538Z",
+      "last_pushed_at": "2026-12-23T19:05:36.538Z",
+      "language": "python",
+      "lines": 481
     }
   }
 }
